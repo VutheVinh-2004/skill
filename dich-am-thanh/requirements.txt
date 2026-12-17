@@ -1,0 +1,6 @@
+vieneu==3.8.7
+tokenizers==0.22.2
+numpy
+faster-whisper>=1.1,<2
+huggingface-hub>=0.34,<1
+imageio-ffmpeg>=0.5

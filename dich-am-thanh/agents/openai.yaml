@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dịch âm thanh"
+  short_description: "Dịch bài giảng và tạo MP3 tiếng Việt theo nhịp gốc"
+  default_prompt: "Dùng $dich-am-thanh để dịch bài giảng này và tạo MP3 giọng Hải Đăng khớp với video."
